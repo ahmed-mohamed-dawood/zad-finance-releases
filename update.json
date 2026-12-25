@@ -1,7 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "4.0.0",
-  "notes": "ميزة التحديث من جوه التطبيق، زرار السجل، وإصلاح شرائح السجل.",
-  "apkUrl": "https://github.com/ahmed-mohamed-dawood/zad-finance-releases/releases/download/v4.0.0/ZAD4-4.0.0-next-signed-2026-12-25-r4.apk",
-  "sha256": "66b463edfb51abea33b1ca7616a1f0deb824f122c8acb897686728a46f33fdfe"
+  "versionCode": 2,
+  "versionName": "4.0.1",
+  "notes": "إصلاح كراش شاشة التحديث، أيقونة واتساب، تصحيح تبويب «الأمانة»، وبصمة الشهادة الصحيحة.",
+  "apkUrl": "https://github.com/ahmed-mohamed-dawood/zad-finance-releases/releases/download/v4.0.1/ZAD4-4.0.1-next-arm64-v8a-signed-2026-12-25.apk",
+  "sha256": "1fddf9f0106f29def1fd7a95016b5d3b4be5c750c14fe301617fd61774c5ef3a",
+  "sizeBytes": 3205979
 }
