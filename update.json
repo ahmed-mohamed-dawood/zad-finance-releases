@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "4.0.3",
-  "notes": "«التقارير» بقت في الصف الأمامي من الإجراءات السريعة (٦ مربعات) وخرجت من قائمة السهم، + رقم النسخة وكارت «الجديد».",
-  "apkUrl": "https://github.com/ahmed-mohamed-dawood/zad-finance-releases/releases/download/v4.0.3/ZAD4-4.0.3-next-arm64-v8a-signed-2026-12-25.apk",
-  "sha256": "7a854b29968ea624b741707326c8d4b961e0fe8b632a75e75c7dd8ae88fe1aaa",
-  "sizeBytes": 3205979
+  "versionCode": 5,
+  "versionName": "4.0.4",
+  "notes": "تخصيص الإجراءات السريعة: ترتيبها وإظهار/إخفاء اللي مش محتاجه، من شاشة كاملة. ورقم النسخة في «عن زاد» وصف الإعدادات وكارت «الجديد» بقى من رقم البيلد نفسه.",
+  "apkUrl": "https://github.com/ahmed-mohamed-dawood/zad-finance-releases/releases/download/v4.0.4/ZAD4-4.0.4-next-arm64-v8a-signed-2026-12-25.apk",
+  "sha256": "ff9245c7f3c54379929f2d5dfa311d72a702553e49f7e774c065fb513a87ce42",
+  "sizeBytes": 3210075
 }
