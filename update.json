@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "4.0.2",
-  "notes": "إصلاح تثبيت التحديث من جوه التطبيق: مجلد cache/update بقى مفتوح للـFileProvider، ورسالة واضحة لو التثبيت ما بدأش.",
-  "apkUrl": "https://github.com/ahmed-mohamed-dawood/zad-finance-releases/releases/download/v4.0.2/ZAD4-4.0.2-next-arm64-v8a-signed-2026-12-25.apk",
-  "sha256": "97190148a5a061f0c41018bc5568c90ddc73d02c3fbc1b505fc25e509a5f23e7",
+  "versionCode": 4,
+  "versionName": "4.0.3",
+  "notes": "«التقارير» بقت في الصف الأمامي من الإجراءات السريعة (٦ مربعات) وخرجت من قائمة السهم، + رقم النسخة وكارت «الجديد».",
+  "apkUrl": "https://github.com/ahmed-mohamed-dawood/zad-finance-releases/releases/download/v4.0.3/ZAD4-4.0.3-next-arm64-v8a-signed-2026-12-25.apk",
+  "sha256": "7a854b29968ea624b741707326c8d4b961e0fe8b632a75e75c7dd8ae88fe1aaa",
   "sizeBytes": 3205979
 }
