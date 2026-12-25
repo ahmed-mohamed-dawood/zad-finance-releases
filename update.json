@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "4.0.1",
-  "notes": "إصلاح كراش شاشة التحديث، أيقونة واتساب، تصحيح تبويب «الأمانة»، وبصمة الشهادة الصحيحة.",
-  "apkUrl": "https://github.com/ahmed-mohamed-dawood/zad-finance-releases/releases/download/v4.0.1/ZAD4-4.0.1-next-arm64-v8a-signed-2026-12-25.apk",
-  "sha256": "1fddf9f0106f29def1fd7a95016b5d3b4be5c750c14fe301617fd61774c5ef3a",
+  "versionCode": 3,
+  "versionName": "4.0.2",
+  "notes": "إصلاح تثبيت التحديث من جوه التطبيق: مجلد cache/update بقى مفتوح للـFileProvider، ورسالة واضحة لو التثبيت ما بدأش.",
+  "apkUrl": "https://github.com/ahmed-mohamed-dawood/zad-finance-releases/releases/download/v4.0.2/ZAD4-4.0.2-next-arm64-v8a-signed-2026-12-25.apk",
+  "sha256": "97190148a5a061f0c41018bc5568c90ddc73d02c3fbc1b505fc25e509a5f23e7",
   "sizeBytes": 3205979
 }
